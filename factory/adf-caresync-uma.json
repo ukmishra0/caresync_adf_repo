@@ -1,0 +1,16 @@
+{
+	"name": "adf-caresync-uma",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "15577c45-a84f-4838-84a1-84e25d469be2",
+		"tenantId": "c67f6b84-f463-4638-aa86-819e4d184ca0"
+	}
+}
